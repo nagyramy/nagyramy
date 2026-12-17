@@ -15,7 +15,7 @@ Software Engineer at Smartly Technologies. I build production web products with 
 
 ### Omnihub — omnichannel messaging & SaaS platform · Private product
 
-A workspace where teams run customer conversations across WhatsApp, Telegram and web chat alongside AI agents and visual workflows. **73 pull requests, 132 commits**, across backend and frontend.
+A workspace where teams run customer conversations across WhatsApp, Telegram and web chat alongside AI agents and visual workflows. I worked across backend, frontend and the design system.
 
 - **Messaging core.** Designed the normalized message format and per-channel capability map that lets one pipeline serve all three channels, plus the outbound queue with retries and failed-state recovery.
 - **WhatsApp and Meta.** Built the integration end to end — Embedded Signup, a shared webhook with signature verification and deduplication, template management through Meta's Graph API, and 24-hour service-window enforcement with template fallback.
@@ -28,7 +28,7 @@ A workspace where teams run customer conversations across WhatsApp, Telegram and
 
 ### GasReg — regulatory licensing & reporting portal · Private product
 
-An Arabic-first portal for gas-market licensees to file license applications, recurring regulatory datasheets and complaints with the regulator. **112 pull requests, 139 commits.**
+An Arabic-first portal for gas-market licensees to file license applications, recurring regulatory datasheets and complaints with the regulator. I worked across the whole Angular application.
 
 - **Datasheet engine.** Built dozens of form editors reproduced cell-for-cell from the regulator's official Excel and Word templates, with bulk paste in from spreadsheets and exports that match the source exactly.
 - **One column spec.** Replaced a row definition that had been duplicated across seven sites with a single ordered spec, closing a class of regressions that type-checked cleanly and only failed at runtime.
@@ -40,7 +40,7 @@ An Arabic-first portal for gas-market licensees to file license applications, re
 
 ### Akhbar Al Khaleej — newsroom publishing platform · Private product
 
-The editorial system behind an Arabic daily newspaper. **32 pull requests, 48 commits**, across a .NET backend and an Angular front end.
+The editorial system behind an Arabic daily newspaper, built on a .NET backend with an Angular front end. I worked across both halves of the stack.
 
 - **Article card renderer.** Built the canvas compositor that renders branded article cards over artwork, and the four templates on it — backed on the server by template contracts, migrations and integration tests.
 - **Image pipeline.** Delivered a library-first picker, crop-on-upload with its own crop-math module, watermarking, batch upload and resumable transfers.
