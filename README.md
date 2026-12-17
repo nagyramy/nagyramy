@@ -1,6 +1,6 @@
 # Hi, I'm Ramy Nagy 👋
 
-Software Engineer at [Smartly Technologies](https://github.com/SmartlyTechnologies), building production web products with TypeScript, Angular, React, Next.js, Node.js and .NET.
+Software Engineer at Smartly Technologies, building production web products with TypeScript, Angular, React, Next.js, Node.js and .NET.
 
 I work on workflow-heavy business software — regulatory licensing portals, newsroom systems, omnichannel messaging platforms and SaaS billing foundations — with a focus on Arabic-first bilingual interfaces, dependable RTL behaviour, and code that stays maintainable as the product grows.
 
