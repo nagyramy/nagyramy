@@ -83,7 +83,7 @@ The editorial system behind an Arabic daily newspaper: a .NET clean-architecture
 
 ## Currently
 
-- Software Engineer at Smartly Technologies, delivering regulatory, licensing, editorial, messaging and SaaS platform products.
+- Software Engineer at Smartly Technologies.
 - Interested in frontend and full-stack work where correctness, bilingual UX and long-term maintainability matter.
 
 ## Let's connect
